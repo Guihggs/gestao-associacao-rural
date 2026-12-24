@@ -1,0 +1,115 @@
+id,nome,apelido,telefone,associado,interno,ativo,matricula,filiado_em,nascimento,situacao,propriedade,area_ha,municipio,observacoes,origem
+1,Paulo Pequizeiro Angico,,(00) 90000-0001,True,False,True,1001,2015-11-10,1998-10-05,ATIVO,Sítio Três Marcos,15.811,Vila Exemplo,,planilha
+2,Wanda Pequizeiro Sucupira,,(00) 90000-0002,True,False,True,1002,2016-10-07,1963-06-13,ATIVO,Sítio Várzea Nova,19.419,Vila Exemplo,,planilha
+3,Raul Pequizeiro Angico,,(00) 90000-0003,True,False,True,1003,2024-07-28,1995-10-19,ATIVO,Sítio Três Marcos,16.211,Vila Exemplo,,planilha
+4,Davi Pequizeiro Umbuzeiro,,(00) 90000-0004,True,False,True,1004,2017-04-18,1969-03-20,ATIVO,Sítio Boa Vista,6.590,Vila Exemplo,,planilha
+5,Nilo Jequitibá Baraúna,,(00) 90000-0005,True,False,True,1005,2021-06-20,1971-02-11,ATIVO,Sítio Boa Vista,11.611,Vila Exemplo,,planilha
+6,Karina Mulungu Catingueira,,(00) 90000-0006,True,False,False,1006,2016-11-25,1976-01-31,DESASSOCIADO,Sítio Três Marcos,24.755,Vila Exemplo,,planilha
+7,Zeca Catingueira Aroeira,,(00) 90000-0007,True,False,True,1007,2020-05-29,1978-06-19,ATIVO,Sítio Boa Vista,5.281,Vila Exemplo,,planilha
+8,Zeca Aroeira Umbuzeiro,,(00) 90000-0008,True,False,True,1008,2017-12-23,1973-06-11,ATIVO,Sítio Pedra Alta,29.700,Vila Exemplo,,planilha
+9,Olga Sucupira Cajueiro,,(00) 90000-0009,True,False,True,1009,2022-03-23,1982-10-12,ATIVO,Sítio Lagoa Seca,7.935,Vila Exemplo,,planilha
+10,Iara Paineira Cedro,,(00) 90000-0010,True,False,True,1010,2022-12-05,1964-06-11,ATIVO,Sítio Pedra Alta,26.400,Vila Exemplo,,planilha
+11,Ana Jatobá Umbuzeiro,,(00) 90000-0011,True,False,True,1011,2015-09-30,1987-04-18,ATIVO,Sítio Pedra Alta,5.974,Vila Exemplo,,planilha
+12,Tomás Catingueira Sucupira,,(00) 90000-0012,True,False,True,1012,2020-01-17,1980-01-24,ATIVO,Sítio Riacho Fundo,3.760,Vila Exemplo,,planilha
+13,Davi Pequizeiro Juazeiro,,(00) 90000-0013,True,False,True,1013,2016-04-11,1998-08-24,ATIVO,Sítio Boa Vista,11.207,Vila Exemplo,,planilha
+14,Yara Sucupira Baraúna,,(00) 90000-0014,True,False,True,1014,2019-01-14,1968-09-04,ATIVO,Sítio Lagoa Seca,16.093,Vila Exemplo,,planilha
+15,Iara Baraúna Pequizeiro,,(00) 90000-0015,True,False,True,1015,2025-02-24,1968-11-03,ATIVO,Sítio Pedra Alta,15.017,Vila Exemplo,,planilha
+16,Lauro Jequitibá Embaúba,,(00) 90000-0016,True,False,True,1016,2023-06-07,1987-12-09,ATIVO,Sítio Lagoa Seca,20.413,Vila Exemplo,,planilha
+17,Yara Catingueira Umbuzeiro,,(00) 90000-0017,True,False,True,1017,2015-10-17,1955-07-19,ATIVO,Sítio Riacho Fundo,11.151,Vila Exemplo,,planilha
+18,Marta Jatobá Umbuzeiro,,(00) 90000-0018,True,False,True,1018,2024-05-17,1957-07-30,ATIVO,Sítio Três Marcos,2.533,Vila Exemplo,,planilha
+19,Gilda Umbuzeiro Mulungu,,(00) 90000-0019,True,False,True,1019,2018-03-16,1955-11-30,ATIVO,Sítio Pedra Alta,25.609,Vila Exemplo,,planilha
+20,Jonas Umbuzeiro Cedro,,(00) 90000-0020,True,False,True,1020,2021-06-26,1974-07-31,ATIVO,Sítio Pedra Alta,2.062,Vila Exemplo,,planilha
+21,Jonas Catingueira Imburana,,(00) 90000-0021,True,False,True,1021,2020-09-03,1995-08-27,ATIVO,Sítio Lagoa Seca,27.502,Vila Exemplo,,planilha
+22,Paulo Embaúba Catingueira,,(00) 90000-0022,True,False,True,1022,2018-03-13,1973-07-24,ATIVO,Sítio Boa Vista,5.923,Vila Exemplo,,planilha
+23,Carla Sucupira Catingueira,,(00) 90000-0023,True,False,True,1023,2017-12-22,1968-06-12,ATIVO,Sítio Várzea Nova,19.154,Vila Exemplo,,planilha
+24,Paulo Baraúna Umbuzeiro,,,True,False,True,1024,2025-02-14,1997-04-04,ATIVO,Sítio Várzea Nova,16.257,Vila Exemplo,,planilha
+25,Wanda Paineira Mulungu,,(00) 90000-0024,True,False,True,1025,2022-12-25,1977-03-09,ATIVO,Sítio Riacho Fundo,1.686,Vila Exemplo,,planilha
+26,Quitéria Juazeiro Cajueiro,,(00) 90000-0025,True,False,True,1026,2015-01-03,1988-03-28,ATIVO,Sítio Várzea Nova,4.140,Vila Exemplo,,planilha
+27,Gilda Sucupira Imburana,,(00) 90000-0026,True,False,True,1027,2015-10-12,1945-12-05,ATIVO,Sítio Boa Vista,28.092,Vila Exemplo,,planilha
+28,Karina Aroeira Jatobá,,(00) 90000-0027,True,False,True,1028,2017-02-02,1982-05-30,ATIVO,Sítio Lagoa Seca,3.542,Vila Exemplo,,planilha
+29,Karina Angico Umbuzeiro,,(00) 90000-0028,True,False,True,1029,2024-11-24,1995-09-17,ATIVO,Sítio Pedra Alta,8.697,Vila Exemplo,,planilha
+30,Heitor Sucupira Mulungu,,(00) 90000-0029,True,False,True,1030,2018-10-04,1975-06-30,ATIVO,Sítio Pedra Alta,28.735,Vila Exemplo,,planilha
+31,Jonas Angico Catingueira,,(00) 90000-0030,True,False,True,1031,2023-10-31,1994-11-09,ATIVO,Sítio Riacho Fundo,19.796,Vila Exemplo,,planilha
+32,Bento Umbuzeiro Cedro,,(00) 90000-0031,True,False,True,1032,2017-03-01,1946-12-27,ATIVO,Sítio Várzea Nova,2.587,Vila Exemplo,,planilha
+33,Ana Aroeira Pequizeiro,,(00) 90000-0032,True,False,True,1033,2024-12-11,1973-08-30,ATIVO,Sítio Boa Vista,12.155,Vila Exemplo,,planilha
+34,Lauro Jatobá Jequitibá,,(00) 90000-0033,True,False,True,1034,2016-06-12,1953-05-18,ATIVO,Sítio Três Marcos,19.739,Vila Exemplo,,planilha
+35,Iara Embaúba Imburana,,(00) 90000-0034,True,False,True,1035,2018-01-24,1976-10-05,ATIVO,Sítio Pedra Alta,6.703,Vila Exemplo,,planilha
+36,Karina Angico Aroeira,,(00) 90000-0035,True,False,True,1036,2020-10-13,1966-03-09,ATIVO,Sítio Várzea Nova,27.273,Vila Exemplo,,planilha
+37,Lauro Cajueiro Pequizeiro,,(00) 90000-0036,True,False,True,1037,2019-10-12,1982-11-23,TRANCADO,Sítio Três Marcos,22.926,Vila Exemplo,,planilha
+38,Ana Sucupira Cedro,,(00) 90000-0037,True,False,True,1038,2019-04-17,1999-08-06,ATIVO,Sítio Várzea Nova,4.592,Vila Exemplo,,planilha
+39,Heitor Sucupira Pequizeiro,,,True,False,True,1039,2019-12-01,1963-01-13,ATIVO,Sítio Boa Vista,18.515,Vila Exemplo,,planilha
+40,Elisa Aroeira Mulungu,,(00) 90000-0038,True,False,False,1040,2023-08-13,1987-10-16,DESASSOCIADO,Sítio Várzea Nova,28.867,Vila Exemplo,,planilha
+41,Gilda Jatobá Sucupira,,(00) 90000-0039,True,False,True,1041,2015-05-07,1984-12-22,ATIVO,Sítio Lagoa Seca,18.074,Vila Exemplo,,planilha
+42,Ana Pequizeiro Baraúna,,,True,False,True,1042,2017-01-20,1953-08-30,ATIVO,Sítio Riacho Fundo,11.445,Vila Exemplo,,planilha
+43,Carla Aroeira Umbuzeiro,,(00) 90000-0040,True,False,True,1043,2022-10-13,1982-05-20,ATIVO,Sítio Boa Vista,29.048,Vila Exemplo,,planilha
+44,Sônia Baraúna Umbuzeiro,,(00) 90000-0041,True,False,True,1044,2015-04-19,1972-08-16,ATIVO,Sítio Três Marcos,20.537,Vila Exemplo,,planilha
+45,Xavier Mulungu Jequitibá,,(00) 90000-0042,True,False,False,1045,2015-04-28,1960-11-22,DESASSOCIADO,Sítio Lagoa Seca,27.821,Vila Exemplo,,planilha
+46,Paulo Paineira Embaúba,,(00) 90000-0043,True,False,True,1046,2023-02-08,1979-06-19,ATIVO,Sítio Pedra Alta,7.261,Vila Exemplo,,planilha
+47,Jonas Jequitibá Cajueiro,,(00) 90000-0044,True,False,True,1047,2022-11-13,1985-06-25,ATIVO,Sítio Boa Vista,1.195,Vila Exemplo,,planilha
+48,Zeca Mulungu Catingueira,,(00) 90000-0045,True,False,True,1048,2022-12-03,1999-06-03,ATIVO,Sítio Boa Vista,28.532,Vila Exemplo,,planilha
+49,Sônia Embaúba Jatobá,,(00) 90000-0046,True,False,True,1049,2020-12-15,1951-04-05,ATIVO,Sítio Várzea Nova,2.752,Vila Exemplo,,planilha
+50,Elisa Cajueiro Paineira,,(00) 90000-0047,True,False,True,1050,2023-01-15,1950-07-11,ATIVO,Sítio Várzea Nova,8.843,Vila Exemplo,,planilha
+51,Olga Cedro Pequizeiro,,(00) 90000-0048,True,False,True,1051,2019-10-06,1966-03-22,ATIVO,Sítio Lagoa Seca,18.766,Vila Exemplo,,planilha
+52,Elisa Cajueiro Sucupira,,(00) 90000-0049,True,False,True,1052,2020-04-27,1961-10-17,ATIVO,Sítio Boa Vista,19.638,Vila Exemplo,,planilha
+53,Marta Cajueiro Cedro,,(00) 90000-0050,True,False,True,1053,2023-12-22,1949-06-19,ATIVO,Sítio Riacho Fundo,22.779,Vila Exemplo,,planilha
+54,Bento Angico Cajueiro,,,True,False,True,1054,2026-05-08,1980-09-02,ATIVO,Sítio Lagoa Seca,25.344,Vila Exemplo,,planilha
+55,Valdir Embaúba Sucupira,,(00) 90000-0051,True,False,True,1055,2024-07-14,1991-08-01,ATIVO,Sítio Três Marcos,27.511,Vila Exemplo,,planilha
+56,Gilda Imburana Angico,,(00) 90000-0052,True,False,True,1056,2026-01-28,1946-06-18,ATIVO,Sítio Boa Vista,12.882,Vila Exemplo,,planilha
+57,Úrsula Catingueira Umbuzeiro,,(00) 90000-0053,True,False,True,1057,2018-02-26,1959-10-19,ATIVO,Sítio Lagoa Seca,25.643,Vila Exemplo,,planilha
+58,Valdir Baraúna Imburana,,(00) 90000-0054,True,False,True,1058,2020-02-06,1982-03-29,ATIVO,Sítio Pedra Alta,4.393,Vila Exemplo,,planilha
+59,Jonas Imburana Paineira,,(00) 90000-0055,True,False,False,1059,2022-01-06,1995-03-02,DESASSOCIADO,Sítio Pedra Alta,8.904,Vila Exemplo,,planilha
+60,Lauro Cedro Jequitibá,,(00) 90000-0056,True,False,True,1060,2015-02-22,1977-10-13,ATIVO,Sítio Boa Vista,18.943,Vila Exemplo,,planilha
+61,Lauro Baraúna Aroeira,,(00) 90000-0057,True,False,True,1061,2021-05-19,1970-12-25,ATIVO,Sítio Três Marcos,1.583,Vila Exemplo,,planilha
+62,Wanda Umbuzeiro Catingueira,,(00) 90000-0058,True,False,True,1062,2018-08-16,1992-03-01,ATIVO,Sítio Riacho Fundo,5.318,Vila Exemplo,,planilha
+63,Tomás Pequizeiro Cedro,,,True,False,True,1063,2016-01-27,1970-03-31,ATIVO,Sítio Lagoa Seca,23.355,Vila Exemplo,,planilha
+64,Lauro Umbuzeiro Jequitibá,,(00) 90000-0059,True,False,False,1064,2018-04-16,1964-10-12,DESASSOCIADO,Sítio Boa Vista,27.001,Vila Exemplo,,planilha
+65,Elisa Aroeira Angico,,(00) 90000-0060,True,False,True,1065,2016-10-05,1985-03-17,ATIVO,Sítio Pedra Alta,17.952,Vila Exemplo,,planilha
+66,Yara Baraúna Cajueiro,,(00) 90000-0061,True,False,True,1066,2026-04-14,1990-11-17,ATIVO,Sítio Riacho Fundo,27.532,Vila Exemplo,,planilha
+67,Xavier Imburana Jequitibá,,,True,False,True,1067,2025-10-25,1956-03-20,ATIVO,Sítio Boa Vista,2.838,Vila Exemplo,,planilha
+68,Tomás Cajueiro Pequizeiro,,(00) 90000-0062,True,False,True,1068,2022-10-07,1998-04-14,ATIVO,Sítio Lagoa Seca,25.517,Vila Exemplo,,planilha
+69,Quitéria Imburana Baraúna,,(00) 90000-0063,True,False,True,1069,2017-01-14,1948-10-02,ATIVO,Sítio Pedra Alta,1.902,Vila Exemplo,,planilha
+70,Carla Mulungu Embaúba,,(00) 90000-0064,True,False,True,1070,2020-03-14,1949-04-13,ATIVO,Sítio Boa Vista,25.050,Vila Exemplo,,planilha
+71,Karina Angico Baraúna,,(00) 90000-0065,False,False,True,,,,,Sítio Três Marcos,20.990,Vila Exemplo,,planilha
+72,Xavier Jatobá Cedro,,,False,False,True,,,,,Sítio Lagoa Seca,22.603,Vila Exemplo,,planilha
+73,Elisa Jatobá Cedro,,,False,False,True,,,,,Sítio Pedra Alta,27.024,Vila Exemplo,,planilha
+74,Jonas Juazeiro Jatobá,,(00) 90000-0066,False,False,True,,,,,Sítio Riacho Fundo,14.155,Vila Exemplo,,planilha
+75,Valdir Pequizeiro Aroeira,,(00) 90000-0067,False,False,True,,,,,Sítio Três Marcos,12.211,Vila Exemplo,,planilha
+76,Paulo Jatobá Aroeira,,(00) 90000-0068,False,False,True,,,,,Sítio Três Marcos,24.566,Vila Exemplo,,planilha
+77,Fábio Pequizeiro Mulungu,,(00) 90000-0069,False,False,True,,,,,Sítio Várzea Nova,11.733,Vila Exemplo,,planilha
+78,Marta Umbuzeiro Embaúba,,(00) 90000-0070,False,False,True,,,,,Sítio Boa Vista,8.377,Vila Exemplo,,planilha
+79,Xavier Paineira Angico,,(00) 90000-0071,False,False,True,,,,,Sítio Lagoa Seca,3.597,Vila Exemplo,,planilha
+80,Nilo Imburana Umbuzeiro,,(00) 90000-0072,False,False,True,,,,,Sítio Pedra Alta,2.153,Vila Exemplo,,planilha
+81,Carla Imburana Jatobá,,(00) 90000-0073,False,False,True,,,,,Sítio Boa Vista,13.155,Vila Exemplo,,planilha
+82,Sônia Baraúna Paineira,,,False,False,True,,,,,Sítio Várzea Nova,26.489,Vila Exemplo,,planilha
+83,Sônia Aroeira Sucupira,,(00) 90000-0074,False,False,True,,,,,Sítio Lagoa Seca,15.281,Vila Exemplo,,planilha
+84,Lauro Cajueiro Jequitibá,,(00) 90000-0075,False,False,True,,,,,Sítio Pedra Alta,17.514,Vila Exemplo,,planilha
+85,Paulo Cedro Jatobá,,(00) 90000-0076,False,False,True,,,,,Sítio Três Marcos,5.038,Vila Exemplo,,planilha
+86,Fábio Aroeira Paineira,,(00) 90000-0077,False,False,True,,,,,Sítio Três Marcos,12.974,Vila Exemplo,,planilha
+87,Olga Jequitibá Paineira,,(00) 90000-0078,False,False,True,,,,,Sítio Riacho Fundo,29.733,Vila Exemplo,,planilha
+88,Marta Umbuzeiro Jequitibá,,(00) 90000-0079,False,False,True,,,,,Sítio Pedra Alta,3.251,Vila Exemplo,,planilha
+89,Heitor Jatobá Mulungu,,(00) 90000-0080,False,False,True,,,,,Sítio Riacho Fundo,1.553,Vila Exemplo,,planilha
+90,Heitor Mulungu Cedro,,(00) 90000-0081,False,False,True,,,,,Sítio Várzea Nova,17.798,Vila Exemplo,,planilha
+91,Olga Cedro Catingueira,,(00) 90000-0082,False,False,True,,,,,Sítio Lagoa Seca,26.275,Vila Exemplo,,planilha
+92,Ana Paineira Umbuzeiro,,(00) 90000-0083,False,False,True,,,,,Sítio Pedra Alta,2.721,Vila Exemplo,,planilha
+93,Valdir Pequizeiro Jatobá,,(00) 90000-0084,False,False,True,,,,,Sítio Riacho Fundo,1.951,Vila Exemplo,,planilha
+94,Zeca Jequitibá Embaúba,,(00) 90000-0085,False,False,True,,,,,Sítio Riacho Fundo,6.790,Vila Exemplo,,planilha
+95,Iara Umbuzeiro Cedro,,(00) 90000-0086,False,False,True,,,,,Sítio Lagoa Seca,24.979,Vila Exemplo,,planilha
+96,Tomás Umbuzeiro Cedro,,(00) 90000-0087,False,False,True,,,,,Sítio Lagoa Seca,21.173,Vila Exemplo,,planilha
+97,Elisa Angico Cajueiro,,(00) 90000-0088,False,False,True,,,,,Sítio Três Marcos,23.101,Vila Exemplo,,planilha
+98,Marta Umbuzeiro Juazeiro,,(00) 90000-0089,False,False,True,,,,,Sítio Pedra Alta,29.546,Vila Exemplo,,planilha
+99,Ana Catingueira Umbuzeiro,,(00) 90000-0090,False,False,True,,,,,Sítio Lagoa Seca,2.262,Vila Exemplo,,planilha
+100,Karina Embaúba Juazeiro,,(00) 90000-0091,False,False,True,,,,,Sítio Boa Vista,22.032,Vila Exemplo,,planilha
+101,Bento Mulungu Pequizeiro,,(00) 90000-0092,False,False,True,,,,,Sítio Riacho Fundo,2.491,Vila Exemplo,,planilha
+102,Zeca Imburana Cedro,,(00) 90000-0093,False,False,True,,,,,Sítio Três Marcos,2.137,Vila Exemplo,,planilha
+103,Lauro Umbuzeiro Catingueira,,(00) 90000-0094,False,False,True,,,,,Sítio Boa Vista,27.048,Vila Exemplo,,planilha
+104,Gilda Paineira Umbuzeiro,,(00) 90000-0095,False,False,True,,,,,Sítio Lagoa Seca,9.278,Vila Exemplo,,planilha
+105,Iara Sucupira Baraúna,,(00) 90000-0096,False,False,True,,,,,Sítio Pedra Alta,11.502,Vila Exemplo,,planilha
+106,Paulo Jequitibá Angico,,(00) 90000-0097,False,False,True,,,,,Sítio Três Marcos,25.248,Vila Exemplo,,planilha
+107,Elisa Mulungu Catingueira,,(00) 90000-0098,False,False,True,,,,,Sítio Pedra Alta,1.069,Vila Exemplo,,planilha
+108,Karina Cajueiro Umbuzeiro,,(00) 90000-0099,False,False,True,,,,,Sítio Pedra Alta,28.974,Vila Exemplo,,planilha
+109,Wanda Pequizeiro Embaúba,,(00) 90000-0100,False,False,True,,,,,Sítio Três Marcos,14.643,Vila Exemplo,,planilha
+110,Lauro Pequizeiro Imburana,,(00) 90000-0101,False,False,True,,,,,Sítio Riacho Fundo,25.997,Vila Exemplo,,planilha
+111,Nilo J.,,,False,False,True,,,,,,,,,planilha
+112,Elisa C.,,,False,False,True,,,,,,,,,planilha
+113,Lauro J.,,,False,False,True,,,,,,,,,planilha
+114,Associação (uso próprio),,,False,True,True,,,,,,,,,planilha

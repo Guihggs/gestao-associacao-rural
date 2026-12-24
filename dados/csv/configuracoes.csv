@@ -1,0 +1,7 @@
+chave,valor,descricao
+nome_associacao,Associação Rural Exemplo,Nome nos recibos
+valor_mensalidade,35.00,Valor mensal por associado
+dia_vencimento,10,Dia de vencimento da mensalidade
+data_saldo_inicial,2024-01-01,Data dos saldos iniciais
+saldo_inicial_banco,20000.00,Saldo do banco na data inicial
+saldo_inicial_caixa,3000.00,Saldo do caixa na data inicial

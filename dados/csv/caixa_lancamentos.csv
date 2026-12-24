@@ -1,0 +1,123 @@
+id,data,conta,tipo,categoria,descricao,fornecedor,valor,grupo,origem,chave_importacao
+1,2024-01-31,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,7832.70,,livro_caixa,lc-2024-01-servicos_trator
+2,2024-01-31,banco,entrada,mensalidades,Mensalidades recebidas no mês,,1540.00,,livro_caixa,lc-2024-01-mensalidades
+3,2024-01-05,banco,saida,transferencia,Reforço do caixa,,3000.00,0d8f706a-da75-4b41-bacc-d08a974f5e26,sistema,
+4,2024-01-05,caixa,entrada,transferencia,Reforço do caixa,,3000.00,0d8f706a-da75-4b41-bacc-d08a974f5e26,sistema,
+5,2024-02-29,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,13736.40,,livro_caixa,lc-2024-02-servicos_trator
+6,2024-02-29,banco,entrada,mensalidades,Mensalidades recebidas no mês,,1680.00,,livro_caixa,lc-2024-02-mensalidades
+7,2024-02-05,banco,saida,transferencia,Reforço do caixa,,3300.00,0b03f8ac-7ba3-4dad-8f45-c62e86cd738f,sistema,
+8,2024-02-05,caixa,entrada,transferencia,Reforço do caixa,,3300.00,0b03f8ac-7ba3-4dad-8f45-c62e86cd738f,sistema,
+9,2024-03-31,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,17406.75,,livro_caixa,lc-2024-03-servicos_trator
+10,2024-03-31,banco,entrada,mensalidades,Mensalidades recebidas no mês,,2065.00,,livro_caixa,lc-2024-03-mensalidades
+11,2024-03-05,banco,saida,transferencia,Reforço do caixa,,2800.00,a0687b0c-b181-4c52-92ca-edf8d66c4570,sistema,
+12,2024-03-05,caixa,entrada,transferencia,Reforço do caixa,,2800.00,a0687b0c-b181-4c52-92ca-edf8d66c4570,sistema,
+13,2024-04-30,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,7860.20,,livro_caixa,lc-2024-04-servicos_trator
+14,2024-04-30,banco,entrada,mensalidades,Mensalidades recebidas no mês,,1750.00,,livro_caixa,lc-2024-04-mensalidades
+15,2024-04-05,banco,saida,transferencia,Reforço do caixa,,2400.00,81a8ff04-0a28-4adf-b794-79f296cf1026,sistema,
+16,2024-04-05,caixa,entrada,transferencia,Reforço do caixa,,2400.00,81a8ff04-0a28-4adf-b794-79f296cf1026,sistema,
+17,2024-05-31,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,5855.00,,livro_caixa,lc-2024-05-servicos_trator
+18,2024-05-31,banco,entrada,mensalidades,Mensalidades recebidas no mês,,1995.00,,livro_caixa,lc-2024-05-mensalidades
+19,2024-05-05,banco,saida,transferencia,Reforço do caixa,,1400.00,8f2bedca-5b11-4305-a65f-12d9e3e6addd,sistema,
+20,2024-05-05,caixa,entrada,transferencia,Reforço do caixa,,1400.00,8f2bedca-5b11-4305-a65f-12d9e3e6addd,sistema,
+21,2024-06-30,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,7458.75,,livro_caixa,lc-2024-06-servicos_trator
+22,2024-06-30,banco,entrada,mensalidades,Mensalidades recebidas no mês,,2065.00,,livro_caixa,lc-2024-06-mensalidades
+23,2024-06-05,banco,saida,transferencia,Reforço do caixa,,1600.00,91b74821-f790-4e31-aab9-3692c711a3db,sistema,
+24,2024-06-05,caixa,entrada,transferencia,Reforço do caixa,,1600.00,91b74821-f790-4e31-aab9-3692c711a3db,sistema,
+25,2024-07-31,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,4592.25,,livro_caixa,lc-2024-07-servicos_trator
+26,2024-07-31,banco,entrada,mensalidades,Mensalidades recebidas no mês,,1785.00,,livro_caixa,lc-2024-07-mensalidades
+27,2024-07-05,banco,saida,transferencia,Reforço do caixa,,1300.00,48047661-faaf-4c6f-8820-b6476c30eff8,sistema,
+28,2024-07-05,caixa,entrada,transferencia,Reforço do caixa,,1300.00,48047661-faaf-4c6f-8820-b6476c30eff8,sistema,
+29,2024-08-31,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,3819.75,,livro_caixa,lc-2024-08-servicos_trator
+30,2024-08-31,banco,entrada,mensalidades,Mensalidades recebidas no mês,,2170.00,,livro_caixa,lc-2024-08-mensalidades
+31,2024-08-05,banco,saida,transferencia,Reforço do caixa,,1100.00,f4292e1d-6069-4375-acdb-584730fb2426,sistema,
+32,2024-08-05,caixa,entrada,transferencia,Reforço do caixa,,1100.00,f4292e1d-6069-4375-acdb-584730fb2426,sistema,
+33,2024-09-30,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,3965.25,,livro_caixa,lc-2024-09-servicos_trator
+34,2024-09-30,banco,entrada,mensalidades,Mensalidades recebidas no mês,,1995.00,,livro_caixa,lc-2024-09-mensalidades
+35,2024-09-05,banco,saida,transferencia,Reforço do caixa,,1700.00,5f700a70-4aa3-43e8-a3ff-8b9ea5353011,sistema,
+36,2024-09-05,caixa,entrada,transferencia,Reforço do caixa,,1700.00,5f700a70-4aa3-43e8-a3ff-8b9ea5353011,sistema,
+37,2024-10-31,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,9437.00,,livro_caixa,lc-2024-10-servicos_trator
+38,2024-10-31,banco,entrada,mensalidades,Mensalidades recebidas no mês,,1715.00,,livro_caixa,lc-2024-10-mensalidades
+39,2024-10-05,banco,saida,transferencia,Reforço do caixa,,3500.00,d2d923f7-5e0e-4742-9ac6-39913668e5aa,sistema,
+40,2024-10-05,caixa,entrada,transferencia,Reforço do caixa,,3500.00,d2d923f7-5e0e-4742-9ac6-39913668e5aa,sistema,
+41,2024-11-30,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,17011.45,,livro_caixa,lc-2024-11-servicos_trator
+42,2024-11-30,banco,entrada,mensalidades,Mensalidades recebidas no mês,,1890.00,,livro_caixa,lc-2024-11-mensalidades
+43,2024-11-05,banco,saida,transferencia,Reforço do caixa,,4200.00,c20931ec-e2df-4d7e-a710-065e532b8058,sistema,
+44,2024-11-05,caixa,entrada,transferencia,Reforço do caixa,,4200.00,c20931ec-e2df-4d7e-a710-065e532b8058,sistema,
+45,2024-12-31,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,16649.50,,livro_caixa,lc-2024-12-servicos_trator
+46,2024-12-31,banco,entrada,mensalidades,Mensalidades recebidas no mês,,2380.00,,livro_caixa,lc-2024-12-mensalidades
+47,2024-12-05,banco,saida,transferencia,Reforço do caixa,,3800.00,17d733ef-d61d-4161-a389-6be70a115426,sistema,
+48,2024-12-05,caixa,entrada,transferencia,Reforço do caixa,,3800.00,17d733ef-d61d-4161-a389-6be70a115426,sistema,
+49,2025-01-31,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,22846.50,,livro_caixa,lc-2025-01-servicos_trator
+50,2025-01-31,banco,entrada,mensalidades,Mensalidades recebidas no mês,,1785.00,,livro_caixa,lc-2025-01-mensalidades
+51,2025-01-05,banco,saida,transferencia,Reforço do caixa,,4400.00,2b0448d0-dfed-4b00-96f6-00420e8306f9,sistema,
+52,2025-01-05,caixa,entrada,transferencia,Reforço do caixa,,4400.00,2b0448d0-dfed-4b00-96f6-00420e8306f9,sistema,
+53,2025-02-28,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,13496.75,,livro_caixa,lc-2025-02-servicos_trator
+54,2025-02-28,banco,entrada,mensalidades,Mensalidades recebidas no mês,,2065.00,,livro_caixa,lc-2025-02-mensalidades
+55,2025-02-05,banco,saida,transferencia,Reforço do caixa,,2900.00,8f4449df-ebdd-4c76-9afe-4a445a9f3f81,sistema,
+56,2025-02-05,caixa,entrada,transferencia,Reforço do caixa,,2900.00,8f4449df-ebdd-4c76-9afe-4a445a9f3f81,sistema,
+57,2025-03-31,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,10106.75,,livro_caixa,lc-2025-03-servicos_trator
+58,2025-03-31,banco,entrada,mensalidades,Mensalidades recebidas no mês,,2100.00,,livro_caixa,lc-2025-03-mensalidades
+59,2025-03-05,banco,saida,transferencia,Reforço do caixa,,3100.00,048275eb-8c51-4d9c-a9cf-7422f55c2fed,sistema,
+60,2025-03-05,caixa,entrada,transferencia,Reforço do caixa,,3100.00,048275eb-8c51-4d9c-a9cf-7422f55c2fed,sistema,
+61,2025-04-30,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,12191.75,,livro_caixa,lc-2025-04-servicos_trator
+62,2025-04-30,banco,entrada,mensalidades,Mensalidades recebidas no mês,,2205.00,,livro_caixa,lc-2025-04-mensalidades
+63,2025-04-05,banco,saida,transferencia,Reforço do caixa,,2100.00,b6e9aa77-4bf9-4f80-9b92-060b160d922b,sistema,
+64,2025-04-05,caixa,entrada,transferencia,Reforço do caixa,,2100.00,b6e9aa77-4bf9-4f80-9b92-060b160d922b,sistema,
+65,2025-05-31,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,7443.75,,livro_caixa,lc-2025-05-servicos_trator
+66,2025-05-31,banco,entrada,mensalidades,Mensalidades recebidas no mês,,2240.00,,livro_caixa,lc-2025-05-mensalidades
+67,2025-05-05,banco,saida,transferencia,Reforço do caixa,,2100.00,881d10a5-90bc-494a-b6f0-aa834cef8e7f,sistema,
+68,2025-05-05,caixa,entrada,transferencia,Reforço do caixa,,2100.00,881d10a5-90bc-494a-b6f0-aa834cef8e7f,sistema,
+69,2025-06-30,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,4764.25,,livro_caixa,lc-2025-06-servicos_trator
+70,2025-06-30,banco,entrada,mensalidades,Mensalidades recebidas no mês,,1995.00,,livro_caixa,lc-2025-06-mensalidades
+71,2025-06-05,banco,saida,transferencia,Reforço do caixa,,1200.00,637f1390-28ec-4fe3-b2ea-eebd8eeea6cc,sistema,
+72,2025-06-05,caixa,entrada,transferencia,Reforço do caixa,,1200.00,637f1390-28ec-4fe3-b2ea-eebd8eeea6cc,sistema,
+73,2025-07-31,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,1328.40,,livro_caixa,lc-2025-07-servicos_trator
+74,2025-07-31,banco,entrada,mensalidades,Mensalidades recebidas no mês,,1855.00,,livro_caixa,lc-2025-07-mensalidades
+75,2025-07-05,banco,saida,transferencia,Reforço do caixa,,1000.00,4a97491d-d367-47c3-9f51-610c32596585,sistema,
+76,2025-07-05,caixa,entrada,transferencia,Reforço do caixa,,1000.00,4a97491d-d367-47c3-9f51-610c32596585,sistema,
+77,2025-08-31,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,4839.89,,livro_caixa,lc-2025-08-servicos_trator
+78,2025-08-31,banco,entrada,mensalidades,Mensalidades recebidas no mês,,1715.00,,livro_caixa,lc-2025-08-mensalidades
+79,2025-08-05,banco,saida,transferencia,Reforço do caixa,,1400.00,90d24215-bca6-494f-9828-a5acf40c1c14,sistema,
+80,2025-08-05,caixa,entrada,transferencia,Reforço do caixa,,1400.00,90d24215-bca6-494f-9828-a5acf40c1c14,sistema,
+81,2025-09-30,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,11020.78,,livro_caixa,lc-2025-09-servicos_trator
+82,2025-09-30,banco,entrada,mensalidades,Mensalidades recebidas no mês,,1855.00,,livro_caixa,lc-2025-09-mensalidades
+83,2025-09-05,banco,saida,transferencia,Reforço do caixa,,3100.00,a58f5d0b-b2c3-4325-9eab-9a750c8a83be,sistema,
+84,2025-09-05,caixa,entrada,transferencia,Reforço do caixa,,3100.00,a58f5d0b-b2c3-4325-9eab-9a750c8a83be,sistema,
+85,2025-10-31,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,11539.19,,livro_caixa,lc-2025-10-servicos_trator
+86,2025-10-31,banco,entrada,mensalidades,Mensalidades recebidas no mês,,1960.00,,livro_caixa,lc-2025-10-mensalidades
+87,2025-10-05,banco,saida,transferencia,Reforço do caixa,,3200.00,3045d6c9-61d4-44b6-bdf4-cb7b24c8a921,sistema,
+88,2025-10-05,caixa,entrada,transferencia,Reforço do caixa,,3200.00,3045d6c9-61d4-44b6-bdf4-cb7b24c8a921,sistema,
+89,2025-11-30,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,20610.60,,livro_caixa,lc-2025-11-servicos_trator
+90,2025-11-30,banco,entrada,mensalidades,Mensalidades recebidas no mês,,1960.00,,livro_caixa,lc-2025-11-mensalidades
+91,2025-11-05,banco,saida,transferencia,Reforço do caixa,,4000.00,6e51566f-92f4-4dc2-aa2a-93c0cbb9c3f2,sistema,
+92,2025-11-05,caixa,entrada,transferencia,Reforço do caixa,,4000.00,6e51566f-92f4-4dc2-aa2a-93c0cbb9c3f2,sistema,
+93,2025-12-31,banco,entrada,servicos_trator,Recebimentos dos tratores no mês,,12984.18,,livro_caixa,lc-2025-12-servicos_trator
+94,2025-12-31,banco,entrada,mensalidades,Mensalidades recebidas no mês,,2310.00,,livro_caixa,lc-2025-12-mensalidades
+95,2025-12-05,banco,saida,transferencia,Reforço do caixa,,3800.00,8b9df290-6238-40b0-818a-b15abc104db2,sistema,
+96,2025-12-05,caixa,entrada,transferencia,Reforço do caixa,,3800.00,8b9df290-6238-40b0-818a-b15abc104db2,sistema,
+97,2026-01-05,banco,saida,transferencia,Reforço do caixa,,4300.00,df740f22-c527-4b6b-89fe-085e52dd8f92,sistema,
+98,2026-01-05,caixa,entrada,transferencia,Reforço do caixa,,4300.00,df740f22-c527-4b6b-89fe-085e52dd8f92,sistema,
+99,2026-02-05,banco,saida,transferencia,Reforço do caixa,,3000.00,5ea37bf5-587c-4b84-8391-2c4adca653aa,sistema,
+100,2026-02-05,caixa,entrada,transferencia,Reforço do caixa,,3000.00,5ea37bf5-587c-4b84-8391-2c4adca653aa,sistema,
+101,2026-03-05,banco,saida,transferencia,Reforço do caixa,,3400.00,b76ed52d-b564-4f19-8a53-a5794901bfb1,sistema,
+102,2026-03-05,caixa,entrada,transferencia,Reforço do caixa,,3400.00,b76ed52d-b564-4f19-8a53-a5794901bfb1,sistema,
+103,2026-04-05,banco,saida,transferencia,Reforço do caixa,,1900.00,747dcab5-89e8-49f7-9dc5-69cbd3cde37b,sistema,
+104,2026-04-05,caixa,entrada,transferencia,Reforço do caixa,,1900.00,747dcab5-89e8-49f7-9dc5-69cbd3cde37b,sistema,
+105,2026-05-05,banco,saida,transferencia,Reforço do caixa,,1300.00,ef24ae42-2def-4483-b1dd-553bd81d2e9a,sistema,
+106,2026-05-05,caixa,entrada,transferencia,Reforço do caixa,,1300.00,ef24ae42-2def-4483-b1dd-553bd81d2e9a,sistema,
+107,2026-06-05,banco,saida,transferencia,Reforço do caixa,,900.00,90c84f77-0fcd-4531-b00c-07cb2629cda8,sistema,
+108,2026-06-05,caixa,entrada,transferencia,Reforço do caixa,,900.00,90c84f77-0fcd-4531-b00c-07cb2629cda8,sistema,
+109,2026-07-05,banco,saida,transferencia,Reforço do caixa,,1100.00,49e3e6d7-ae75-4b6b-aaa0-147f99126ca0,sistema,
+110,2026-07-05,caixa,entrada,transferencia,Reforço do caixa,,1100.00,49e3e6d7-ae75-4b6b-aaa0-147f99126ca0,sistema,
+111,2026-08-05,banco,saida,transferencia,Reforço do caixa,,1400.00,f3db40d4-2e09-4de7-9758-e70a8f0c486e,sistema,
+112,2026-08-05,caixa,entrada,transferencia,Reforço do caixa,,1400.00,f3db40d4-2e09-4de7-9758-e70a8f0c486e,sistema,
+113,2026-09-05,banco,saida,transferencia,Reforço do caixa,,2500.00,80ab6e57-b526-467d-852b-b909fed2ad4b,sistema,
+114,2026-09-05,caixa,entrada,transferencia,Reforço do caixa,,2500.00,80ab6e57-b526-467d-852b-b909fed2ad4b,sistema,
+115,2026-10-05,banco,saida,transferencia,Reforço do caixa,,3100.00,c30ef018-213a-48b1-8c0a-83ef7b0c26d9,sistema,
+116,2026-10-05,caixa,entrada,transferencia,Reforço do caixa,,3100.00,c30ef018-213a-48b1-8c0a-83ef7b0c26d9,sistema,
+117,2026-11-05,banco,saida,transferencia,Reforço do caixa,,3800.00,f20989ae-c85d-41eb-8b81-e33671e25ba5,sistema,
+118,2026-11-05,caixa,entrada,transferencia,Reforço do caixa,,3800.00,f20989ae-c85d-41eb-8b81-e33671e25ba5,sistema,
+119,2026-12-05,banco,saida,transferencia,Reforço do caixa,,3100.00,07c0b296-d39c-4e72-9f01-ed004e18ad87,sistema,
+120,2026-12-05,caixa,entrada,transferencia,Reforço do caixa,,3100.00,07c0b296-d39c-4e72-9f01-ed004e18ad87,sistema,
+121,2025-08-15,banco,entrada,convenio,Convênio de apoio (fictício),,15000.00,,sistema,
+122,2026-05-20,caixa,entrada,doacao,Bazar da associação,,1850.00,,sistema,

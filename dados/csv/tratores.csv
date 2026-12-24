@@ -1,0 +1,4 @@
+id,nome,modelo,ano,status,intervalo_revisao_horas
+1,Trator Azul,Modelo A 75 cv,2014,ativo,250
+2,Trator Verde,Modelo B 85 cv,2019,ativo,250
+3,Trator Laranja,Modelo C 60 cv,2010,ativo,200

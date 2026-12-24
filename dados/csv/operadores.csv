@@ -1,0 +1,6 @@
+id,nome,telefone,valor_hora,ativo
+1,Bento Aroeira Embaúba,(00) 90000-0102,22.00,True
+2,Wanda Juazeiro Aroeira,(00) 90000-0103,22.00,True
+3,Lauro Cedro Cajueiro,(00) 90000-0104,22.00,True
+4,Valdir Angico Pequizeiro,(00) 90000-0105,22.00,True
+5,Marta Umbuzeiro Sucupira,(00) 90000-0106,22.00,False

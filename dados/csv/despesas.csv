@@ -1,0 +1,206 @@
+id,data,categoria,descricao,valor,trator_id,litros,fornecedor,conta,origem
+1,2024-10-15,manutencao,Revisão periódica,830.00,2,,Oficina Exemplo,banco,planilha
+2,2024-10-18,manutencao,Revisão periódica,1080.00,1,,Oficina Exemplo,banco,planilha
+3,2024-11-15,manutencao,Revisão periódica,990.00,3,,Oficina Exemplo,banco,planilha
+4,2025-02-18,manutencao,Revisão periódica,1090.00,2,,Oficina Exemplo,banco,planilha
+5,2025-03-06,manutencao,Revisão periódica,700.00,1,,Oficina Exemplo,banco,planilha
+6,2025-09-01,manutencao,Revisão periódica,1020.00,3,,Oficina Exemplo,banco,planilha
+7,2025-11-11,manutencao,Revisão periódica,940.00,1,,Oficina Exemplo,banco,planilha
+8,2025-11-11,manutencao,Revisão periódica,840.00,2,,Oficina Exemplo,banco,planilha
+9,2026-03-27,manutencao,Revisão periódica,1000.00,3,,Oficina Exemplo,banco,planilha
+10,2026-04-06,manutencao,Revisão periódica,930.00,1,,Oficina Exemplo,banco,planilha
+11,2026-04-20,manutencao,Revisão periódica,890.00,2,,Oficina Exemplo,banco,planilha
+12,2024-01-14,diesel,Abastecimento,1629.61,1,270.7,Posto Exemplo,banco,planilha
+13,2024-01-13,diesel,Abastecimento,1833.83,2,297.7,Posto Exemplo,banco,planilha
+14,2024-01-02,pecas,Reposição de peças,1385.00,2,,Peças Exemplo,banco,planilha
+15,2024-01-17,diesel,Abastecimento,1239.98,3,196.2,Posto Exemplo,banco,planilha
+16,2024-01-19,operador,Pagamento dos operadores,2393.60,,,,caixa,planilha
+17,2024-01-10,administrativa,"Energia, internet e material",598.00,,,,caixa,planilha
+18,2024-02-14,diesel,Abastecimento,1837.20,1,306.2,Posto Exemplo,banco,planilha
+19,2024-02-07,diesel,Abastecimento,1639.44,2,264.0,Posto Exemplo,banco,planilha
+20,2024-02-15,diesel,Abastecimento,1971.92,3,313.5,Posto Exemplo,banco,planilha
+21,2024-02-19,operador,Pagamento dos operadores,2703.80,,,,caixa,planilha
+22,2024-02-10,administrativa,"Energia, internet e material",432.00,,,,caixa,planilha
+23,2024-03-18,diesel,Abastecimento,1355.81,1,221.9,Posto Exemplo,banco,planilha
+24,2024-03-13,diesel,Abastecimento,2685.79,2,443.2,Posto Exemplo,banco,planilha
+25,2024-03-19,diesel,Abastecimento,567.32,3,92.7,Posto Exemplo,banco,planilha
+26,2024-03-01,pecas,Reposição de peças,575.00,3,,Peças Exemplo,banco,planilha
+27,2024-03-19,operador,Pagamento dos operadores,2215.40,,,,caixa,planilha
+28,2024-03-10,administrativa,"Energia, internet e material",369.00,,,,caixa,planilha
+29,2024-03-15,seguro,Seguro anual dos tratores,4200.00,,,Seguradora Exemplo,banco,planilha
+30,2024-04-15,diesel,Abastecimento,1381.19,1,221.7,Posto Exemplo,banco,planilha
+31,2024-04-12,diesel,Abastecimento,1381.25,2,221.0,Posto Exemplo,banco,planilha
+32,2024-04-10,diesel,Abastecimento,519.26,3,86.4,Posto Exemplo,banco,planilha
+33,2024-04-19,operador,Pagamento dos operadores,1797.40,,,,caixa,planilha
+34,2024-04-10,administrativa,"Energia, internet e material",502.00,,,,caixa,planilha
+35,2024-05-16,diesel,Abastecimento,537.81,1,91.0,Posto Exemplo,banco,planilha
+36,2024-05-16,diesel,Abastecimento,394.55,2,65.0,Posto Exemplo,banco,planilha
+37,2024-05-17,diesel,Abastecimento,517.05,3,83.8,Posto Exemplo,banco,planilha
+38,2024-05-19,pecas,Reposição de peças,1200.00,3,,Peças Exemplo,banco,planilha
+39,2024-05-19,operador,Pagamento dos operadores,794.20,,,,caixa,planilha
+40,2024-05-10,administrativa,"Energia, internet e material",566.00,,,,caixa,planilha
+41,2024-06-11,diesel,Abastecimento,1301.58,1,206.6,Posto Exemplo,banco,planilha
+42,2024-06-07,diesel,Abastecimento,532.56,2,84.4,Posto Exemplo,banco,planilha
+43,2024-06-18,diesel,Abastecimento,338.75,3,54.2,Posto Exemplo,banco,planilha
+44,2024-06-19,operador,Pagamento dos operadores,1047.20,,,,caixa,planilha
+45,2024-06-10,administrativa,"Energia, internet e material",455.00,,,,caixa,planilha
+46,2024-07-16,diesel,Abastecimento,481.21,1,75.9,Posto Exemplo,banco,planilha
+47,2024-07-09,diesel,Abastecimento,200.88,2,32.4,Posto Exemplo,banco,planilha
+48,2024-07-07,diesel,Abastecimento,659.19,3,109.5,Posto Exemplo,banco,planilha
+49,2024-07-19,operador,Pagamento dos operadores,655.60,,,,caixa,planilha
+50,2024-07-10,administrativa,"Energia, internet e material",372.00,,,,caixa,planilha
+51,2024-08-08,diesel,Abastecimento,662.69,1,106.2,Posto Exemplo,banco,planilha
+52,2024-08-09,diesel,Abastecimento,154.38,2,24.7,Posto Exemplo,banco,planilha
+53,2024-08-07,diesel,Abastecimento,177.78,3,28.4,Posto Exemplo,banco,planilha
+54,2024-08-19,operador,Pagamento dos operadores,457.60,,,,caixa,planilha
+55,2024-08-10,administrativa,"Energia, internet e material",558.00,,,,caixa,planilha
+56,2024-09-09,diesel,Abastecimento,419.26,1,69.3,Posto Exemplo,banco,planilha
+57,2024-09-07,diesel,Abastecimento,516.37,2,84.1,Posto Exemplo,banco,planilha
+58,2024-09-19,pecas,Reposição de peças,250.00,2,,Peças Exemplo,banco,planilha
+59,2024-09-16,diesel,Abastecimento,936.03,3,153.7,Posto Exemplo,banco,planilha
+60,2024-09-19,operador,Pagamento dos operadores,1106.60,,,,caixa,planilha
+61,2024-09-10,administrativa,"Energia, internet e material",430.00,,,,caixa,planilha
+62,2024-10-18,diesel,Abastecimento,2185.66,1,369.2,Posto Exemplo,banco,planilha
+63,2024-10-09,diesel,Abastecimento,2631.99,2,446.1,Posto Exemplo,banco,planilha
+64,2024-10-15,pecas,Reposição de peças,890.00,2,,Peças Exemplo,banco,planilha
+65,2024-10-19,diesel,Abastecimento,1238.95,3,197.6,Posto Exemplo,banco,planilha
+66,2024-10-19,operador,Pagamento dos operadores,2895.20,,,,caixa,planilha
+67,2024-10-10,administrativa,"Energia, internet e material",533.00,,,,caixa,planilha
+68,2024-11-11,diesel,Abastecimento,2695.78,1,450.8,Posto Exemplo,banco,planilha
+69,2024-11-05,pecas,Reposição de peças,1165.00,1,,Peças Exemplo,banco,planilha
+70,2024-11-13,diesel,Abastecimento,2565.07,2,426.8,Posto Exemplo,banco,planilha
+71,2024-11-14,diesel,Abastecimento,1568.67,3,248.6,Posto Exemplo,banco,planilha
+72,2024-11-19,operador,Pagamento dos operadores,3625.60,,,,caixa,planilha
+73,2024-11-10,administrativa,"Energia, internet e material",536.00,,,,caixa,planilha
+74,2024-12-13,diesel,Abastecimento,2472.44,1,393.7,Posto Exemplo,banco,planilha
+75,2024-12-02,pecas,Reposição de peças,360.00,1,,Peças Exemplo,banco,planilha
+76,2024-12-19,diesel,Abastecimento,2460.09,2,407.3,Posto Exemplo,banco,planilha
+77,2024-12-18,diesel,Abastecimento,1171.18,3,197.5,Posto Exemplo,banco,planilha
+78,2024-12-19,operador,Pagamento dos operadores,3225.20,,,,caixa,planilha
+79,2024-12-10,administrativa,"Energia, internet e material",476.00,,,,caixa,planilha
+80,2025-01-10,diesel,Abastecimento,1983.66,1,321.5,Posto Exemplo,banco,planilha
+81,2025-01-17,diesel,Abastecimento,2978.76,2,478.9,Posto Exemplo,banco,planilha
+82,2025-01-12,diesel,Abastecimento,2670.46,3,438.5,Posto Exemplo,banco,planilha
+83,2025-01-19,operador,Pagamento dos operadores,3814.80,,,,caixa,planilha
+84,2025-01-10,administrativa,"Energia, internet e material",476.00,,,,caixa,planilha
+85,2025-02-10,diesel,Abastecimento,1680.20,1,280.5,Posto Exemplo,banco,planilha
+86,2025-02-10,diesel,Abastecimento,2160.27,2,338.6,Posto Exemplo,banco,planilha
+87,2025-02-19,diesel,Abastecimento,915.12,3,147.6,Posto Exemplo,banco,planilha
+88,2025-02-19,operador,Pagamento dos operadores,2338.60,,,,caixa,planilha
+89,2025-02-10,administrativa,"Energia, internet e material",405.00,,,,caixa,planilha
+90,2025-03-19,diesel,Abastecimento,1845.00,1,307.5,Posto Exemplo,banco,planilha
+91,2025-03-17,diesel,Abastecimento,2001.28,2,329.7,Posto Exemplo,banco,planilha
+92,2025-03-09,diesel,Abastecimento,879.22,3,140.9,Posto Exemplo,banco,planilha
+93,2025-03-19,operador,Pagamento dos operadores,2479.40,,,,caixa,planilha
+94,2025-03-10,administrativa,"Energia, internet e material",492.00,,,,caixa,planilha
+95,2025-03-15,seguro,Seguro anual dos tratores,4200.00,,,Seguradora Exemplo,banco,planilha
+96,2025-04-17,diesel,Abastecimento,1191.02,1,199.5,Posto Exemplo,banco,planilha
+97,2025-04-07,diesel,Abastecimento,1086.53,2,179.0,Posto Exemplo,banco,planilha
+98,2025-04-06,diesel,Abastecimento,586.32,3,91.9,Posto Exemplo,banco,planilha
+99,2025-04-19,operador,Pagamento dos operadores,1509.20,,,,caixa,planilha
+100,2025-04-10,administrativa,"Energia, internet e material",414.00,,,,caixa,planilha
+101,2025-05-09,diesel,Abastecimento,1299.13,1,209.2,Posto Exemplo,banco,planilha
+102,2025-05-06,diesel,Abastecimento,1444.81,2,229.7,Posto Exemplo,banco,planilha
+103,2025-05-18,diesel,Abastecimento,539.96,3,84.9,Posto Exemplo,banco,planilha
+104,2025-05-19,operador,Pagamento dos operadores,1535.60,,,,caixa,planilha
+105,2025-05-10,administrativa,"Energia, internet e material",435.00,,,,caixa,planilha
+106,2025-06-15,diesel,Abastecimento,477.46,1,78.4,Posto Exemplo,banco,planilha
+107,2025-06-14,diesel,Abastecimento,409.28,2,68.1,Posto Exemplo,banco,planilha
+108,2025-06-17,diesel,Abastecimento,240.63,3,39.0,Posto Exemplo,banco,planilha
+109,2025-06-19,operador,Pagamento dos operadores,550.00,,,,caixa,planilha
+110,2025-06-10,administrativa,"Energia, internet e material",591.00,,,,caixa,planilha
+111,2025-07-19,diesel,Abastecimento,129.49,1,21.8,Posto Exemplo,banco,planilha
+112,2025-07-09,diesel,Abastecimento,342.54,2,56.9,Posto Exemplo,banco,planilha
+113,2025-07-08,diesel,Abastecimento,288.19,3,45.6,Posto Exemplo,banco,planilha
+114,2025-07-19,operador,Pagamento dos operadores,407.00,,,,caixa,planilha
+115,2025-07-10,administrativa,"Energia, internet e material",511.00,,,,caixa,planilha
+116,2025-08-18,diesel,Abastecimento,851.55,1,142.4,Posto Exemplo,banco,planilha
+117,2025-08-10,diesel,Abastecimento,385.86,2,65.4,Posto Exemplo,banco,planilha
+118,2025-08-16,pecas,Reposição de peças,1415.00,2,,Peças Exemplo,banco,planilha
+119,2025-08-07,diesel,Abastecimento,435.69,3,70.5,Posto Exemplo,banco,planilha
+120,2025-08-19,operador,Pagamento dos operadores,783.20,,,,caixa,planilha
+121,2025-08-10,administrativa,"Energia, internet e material",422.00,,,,caixa,planilha
+122,2025-09-12,diesel,Abastecimento,2148.78,1,336.8,Posto Exemplo,banco,planilha
+123,2025-09-12,diesel,Abastecimento,1874.86,2,316.7,Posto Exemplo,banco,planilha
+124,2025-09-19,pecas,Reposição de peças,1445.00,2,,Peças Exemplo,banco,planilha
+125,2025-09-07,diesel,Abastecimento,586.48,3,98.9,Posto Exemplo,banco,planilha
+126,2025-09-19,operador,Pagamento dos operadores,2477.20,,,,caixa,planilha
+127,2025-09-10,administrativa,"Energia, internet e material",447.00,,,,caixa,planilha
+128,2025-10-17,diesel,Abastecimento,2529.62,1,427.3,Posto Exemplo,banco,planilha
+129,2025-10-08,pecas,Reposição de peças,1635.00,1,,Peças Exemplo,banco,planilha
+130,2025-10-13,diesel,Abastecimento,1833.31,2,293.8,Posto Exemplo,banco,planilha
+131,2025-10-14,diesel,Abastecimento,419.95,3,67.3,Posto Exemplo,banco,planilha
+132,2025-10-19,operador,Pagamento dos operadores,2602.60,,,,caixa,planilha
+133,2025-10-10,administrativa,"Energia, internet e material",497.00,,,,caixa,planilha
+134,2025-11-09,diesel,Abastecimento,2748.42,1,451.3,Posto Exemplo,banco,planilha
+135,2025-11-06,diesel,Abastecimento,2347.27,2,386.7,Posto Exemplo,banco,planilha
+136,2025-11-18,diesel,Abastecimento,1218.27,3,201.7,Posto Exemplo,banco,planilha
+137,2025-11-19,operador,Pagamento dos operadores,3438.60,,,,caixa,planilha
+138,2025-11-10,administrativa,"Energia, internet e material",590.00,,,,caixa,planilha
+139,2025-12-11,diesel,Abastecimento,2362.28,1,372.6,Posto Exemplo,banco,planilha
+140,2025-12-07,diesel,Abastecimento,1897.66,2,304.6,Posto Exemplo,banco,planilha
+141,2025-12-12,diesel,Abastecimento,1858.03,3,303.6,Posto Exemplo,banco,planilha
+142,2025-12-19,operador,Pagamento dos operadores,3152.60,,,,caixa,planilha
+143,2025-12-10,administrativa,"Energia, internet e material",398.00,,,,caixa,planilha
+144,2026-01-19,diesel,Abastecimento,2689.83,1,444.6,Posto Exemplo,banco,planilha
+145,2026-01-13,diesel,Abastecimento,2464.99,2,396.3,Posto Exemplo,banco,planilha
+146,2026-01-12,diesel,Abastecimento,2018.84,3,334.8,Posto Exemplo,banco,planilha
+147,2026-01-19,operador,Pagamento dos operadores,3671.80,,,,caixa,planilha
+148,2026-01-10,administrativa,"Energia, internet e material",408.00,,,,caixa,planilha
+149,2026-02-14,diesel,Abastecimento,1472.74,1,231.2,Posto Exemplo,banco,planilha
+150,2026-02-13,diesel,Abastecimento,1576.20,2,262.7,Posto Exemplo,banco,planilha
+151,2026-02-07,diesel,Abastecimento,1297.70,3,218.1,Posto Exemplo,banco,planilha
+152,2026-02-19,operador,Pagamento dos operadores,2351.80,,,,caixa,planilha
+153,2026-02-10,administrativa,"Energia, internet e material",538.00,,,,caixa,planilha
+154,2026-03-18,diesel,Abastecimento,2324.60,1,378.6,Posto Exemplo,banco,planilha
+155,2026-03-08,diesel,Abastecimento,2312.85,2,377.3,Posto Exemplo,banco,planilha
+156,2026-03-08,diesel,Abastecimento,993.97,3,167.9,Posto Exemplo,banco,planilha
+157,2026-03-14,pecas,Reposição de peças,705.00,3,,Peças Exemplo,banco,planilha
+158,2026-03-19,operador,Pagamento dos operadores,2785.20,,,,caixa,planilha
+159,2026-03-10,administrativa,"Energia, internet e material",445.00,,,,caixa,planilha
+160,2026-03-15,seguro,Seguro anual dos tratores,4200.00,,,Seguradora Exemplo,banco,planilha
+161,2026-04-19,diesel,Abastecimento,1035.16,1,171.1,Posto Exemplo,banco,planilha
+162,2026-04-12,diesel,Abastecimento,856.36,2,144.9,Posto Exemplo,banco,planilha
+163,2026-04-16,diesel,Abastecimento,672.56,3,110.8,Posto Exemplo,banco,planilha
+164,2026-04-19,operador,Pagamento dos operadores,1335.40,,,,caixa,planilha
+165,2026-04-10,administrativa,"Energia, internet e material",380.00,,,,caixa,planilha
+166,2026-05-10,diesel,Abastecimento,244.00,1,40.0,Posto Exemplo,banco,planilha
+167,2026-05-08,diesel,Abastecimento,998.08,2,164.7,Posto Exemplo,banco,planilha
+168,2026-05-14,diesel,Abastecimento,223.52,3,35.2,Posto Exemplo,banco,planilha
+169,2026-05-19,operador,Pagamento dos operadores,728.20,,,,caixa,planilha
+170,2026-05-10,administrativa,"Energia, internet e material",580.00,,,,caixa,planilha
+171,2026-06-14,diesel,Abastecimento,659.12,2,107.0,Posto Exemplo,banco,planilha
+172,2026-06-19,operador,Pagamento dos operadores,319.00,,,,caixa,planilha
+173,2026-06-10,administrativa,"Energia, internet e material",507.00,,,,caixa,planilha
+174,2026-07-12,diesel,Abastecimento,530.17,1,85.1,Posto Exemplo,banco,sistema
+175,2026-07-04,pecas,Reposição de peças,1645.00,2,,Peças Exemplo,banco,sistema
+176,2026-07-14,diesel,Abastecimento,522.41,3,87.8,Posto Exemplo,banco,sistema
+177,2026-07-19,operador,Pagamento dos operadores,539.00,,,,caixa,sistema
+178,2026-07-10,administrativa,"Energia, internet e material",593.00,,,,caixa,sistema
+179,2026-08-06,diesel,Abastecimento,575.10,1,90.0,Posto Exemplo,banco,sistema
+180,2026-08-07,diesel,Abastecimento,780.19,2,127.9,Posto Exemplo,banco,sistema
+181,2026-08-09,diesel,Abastecimento,224.59,3,37.0,Posto Exemplo,banco,sistema
+182,2026-08-11,pecas,Reposição de peças,1310.00,3,,Peças Exemplo,banco,sistema
+183,2026-08-19,operador,Pagamento dos operadores,827.20,,,,caixa,sistema
+184,2026-08-10,administrativa,"Energia, internet e material",368.00,,,,caixa,sistema
+185,2026-09-19,diesel,Abastecimento,1484.25,1,237.1,Posto Exemplo,banco,sistema
+186,2026-09-17,pecas,Reposição de peças,1445.00,1,,Peças Exemplo,banco,sistema
+187,2026-09-07,diesel,Abastecimento,1623.60,2,270.6,Posto Exemplo,banco,sistema
+188,2026-09-13,diesel,Abastecimento,723.86,3,117.7,Posto Exemplo,banco,sistema
+189,2026-09-19,operador,Pagamento dos operadores,1854.60,,,,caixa,sistema
+190,2026-09-10,administrativa,"Energia, internet e material",478.00,,,,caixa,sistema
+191,2026-10-06,diesel,Abastecimento,1491.40,1,251.5,Posto Exemplo,banco,sistema
+192,2026-10-18,diesel,Abastecimento,1798.65,2,285.5,Posto Exemplo,banco,sistema
+193,2026-10-12,diesel,Abastecimento,1748.76,3,294.9,Posto Exemplo,banco,sistema
+194,2026-10-19,operador,Pagamento dos operadores,2549.80,,,,caixa,sistema
+195,2026-10-10,administrativa,"Energia, internet e material",504.00,,,,caixa,sistema
+196,2026-11-18,diesel,Abastecimento,3101.92,1,497.9,Posto Exemplo,banco,sistema
+197,2026-11-08,diesel,Abastecimento,3263.99,2,527.3,Posto Exemplo,banco,sistema
+198,2026-11-18,diesel,Abastecimento,607.34,3,97.8,Posto Exemplo,banco,sistema
+199,2026-11-19,operador,Pagamento dos operadores,3212.00,,,,caixa,sistema
+200,2026-11-10,administrativa,"Energia, internet e material",471.00,,,,caixa,sistema
+201,2026-12-15,diesel,Abastecimento,2484.62,1,400.1,Posto Exemplo,banco,sistema
+202,2026-12-14,diesel,Abastecimento,1792.40,2,280.5,Posto Exemplo,banco,sistema
+203,2026-12-08,diesel,Abastecimento,949.83,3,159.1,Posto Exemplo,banco,sistema
+204,2026-12-19,operador,Pagamento dos operadores,2459.60,,,,caixa,sistema
+205,2026-12-10,administrativa,"Energia, internet e material",516.00,,,,caixa,sistema
